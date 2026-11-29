@@ -11,7 +11,7 @@
 1. فك ضغط ملف المشروع.
 2. ارفع محتويات المجلد إلى مستودع GitHub أو اسحب مجلد المشروع إلى Netlify.
 3. اجعل Publish directory هو `.` ولا توجد خطوة Build مطلوبة.
-4. بعد النشر، تحقق من أن `https://riyadh-restoration-riyadh.netlify.app/sitemap.xml` و`/robots.txt` يعملان.
+4. بعد النشر، تحقق من أن `https://riyadh-restoration.vercel.app/sitemap.xml` و`/robots.txt` يعملان.
 5. أضف النطاق إلى Google Search Console، ثم أرسل `sitemap.xml`.
 
 ## بيانات يجب استكمالها قبل الإطلاق

@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://riyadh-restoration-riyadh.netlify.app/index.html</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://riyadh-restoration-riyadh.netlify.app/about.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://riyadh-restoration-riyadh.netlify.app/services.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://riyadh-restoration-riyadh.netlify.app/villa-restoration.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://riyadh-restoration-riyadh.netlify.app/finishing.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://riyadh-restoration-riyadh.netlify.app/projects.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://riyadh-restoration-riyadh.netlify.app/contact.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://riyadh-restoration-riyadh.netlify.app/index-en.html</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://riyadh-restoration-riyadh.netlify.app/about-en.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://riyadh-restoration-riyadh.netlify.app/services-en.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://riyadh-restoration-riyadh.netlify.app/villa-restoration-en.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://riyadh-restoration-riyadh.netlify.app/finishing-en.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://riyadh-restoration-riyadh.netlify.app/projects-en.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://riyadh-restoration-riyadh.netlify.app/contact-en.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://riyadh-restoration.vercel.app/index.html</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://riyadh-restoration.vercel.app/about.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://riyadh-restoration.vercel.app/services.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://riyadh-restoration.vercel.app/villa-restoration.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://riyadh-restoration.vercel.app/finishing.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://riyadh-restoration.vercel.app/projects.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://riyadh-restoration.vercel.app/contact.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://riyadh-restoration.vercel.app/index-en.html</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://riyadh-restoration.vercel.app/about-en.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://riyadh-restoration.vercel.app/services-en.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://riyadh-restoration.vercel.app/villa-restoration-en.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://riyadh-restoration.vercel.app/finishing-en.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://riyadh-restoration.vercel.app/projects-en.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://riyadh-restoration.vercel.app/contact-en.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
